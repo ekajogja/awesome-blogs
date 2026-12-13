@@ -102,6 +102,8 @@ Browse by category to discover high-quality blogs on your favorite topics. Star 
 
 ## Philosophy & Life
 
+* **Bisha Underground (Bisha)** - [bisha.neocities.org](https://bisha.neocities.org/)  
+  _Independent web archive and digital garden featuring fine art, literature and book notes, essays on media and culture, digital shrines, and interactive web experiments._
 * **The Marginalian (Maria Popova)** - [themarginalian.org](https://www.themarginalian.org/)  
   _Curated explorations of art, science, philosophy, and poetry from a humanist perspective._
 * **Mark Manson** - [markmanson.net](https://markmanson.net/)  
